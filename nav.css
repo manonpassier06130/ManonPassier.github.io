@@ -1,0 +1,54 @@
+/* nav.css — Styles de la barre de navigation */
+
+/* Conteneur principal de la nav — sticky en haut de page */
+/* position: fixed est interdit, on utilise sticky qui reste dans le flux */
+.site-nav {
+  position: sticky;
+  top: 0;
+  background-color: var(--bg-page);
+  border-bottom: 1px solid var(--bg-card);
+  padding: var(--spacing-md) var(--spacing-lg);
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Logo centré dans la nav */
+.nav-logo {
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  text-decoration: none;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* Bouton d'action — positionné à droite via margin-left auto */
+.nav-cta {
+  margin-left: auto;
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  color: var(--bg-page);
+  background-color: var(--color-primary);
+  text-decoration: none;
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-radius: var(--radius-card);
+  transition: background-color var(--transition-base);
+}
+
+/* Hover du bouton d'action */
+.nav-cta:hover {
+  background-color: var(--color-accent);
+}
+
+/* --- Responsive mobile (max 768px) --- */
+@media (max-width: 768px) {
+
+  /* Sur mobile, on réduit les paddings */
+  .site-nav {
+    padding: var(--spacing-sm) var(--spacing-md);
+  }
+
+}

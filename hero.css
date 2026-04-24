@@ -1,0 +1,57 @@
+/* hero.css — Styles de la section bannière d'introduction */
+
+/* Section hero — grande zone d'intro en haut de page */
+.hero {
+  background-color: var(--bg-page);
+  padding: var(--spacing-xl) var(--spacing-lg);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--spacing-md);
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Titre principal — un seul h1 sur la page */
+.hero-title {
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin: 0;
+  line-height: 1.15;
+}
+
+/* Accroche courte sous le titre */
+.hero-tagline {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  font-weight: 400;
+  color: var(--text-secondary);
+  margin: 0;
+  max-width: 560px;
+  line-height: 1.6;
+}
+
+/* Discipline et année — petite ligne de contexte */
+.hero-meta {
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin: 0;
+  letter-spacing: 0.04em;
+}
+
+/* --- Responsive mobile (max 768px) --- */
+@media (max-width: 768px) {
+
+  .hero {
+    padding: var(--spacing-lg) var(--spacing-md);
+  }
+
+  .hero-title {
+    font-size: 1.8rem;
+  }
+
+}

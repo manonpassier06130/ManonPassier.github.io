@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Strate — [Sans titre]</title>
+
+  <!-- Google Fonts — Bricolage Grotesque -->
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <!-- Feuilles de style dans l'ordre obligatoire -->
+  <link rel="stylesheet" href="variables.css">
+  <link rel="stylesheet" href="reset.css">
+  <link rel="stylesheet" href="nav.css">
+  <link rel="stylesheet" href="hero.css">
+  <link rel="stylesheet" href="projects.css">
+  <link rel="stylesheet" href="contact.css">
+  <link rel="stylesheet" href="footer.css">
+  <!-- CSS spécifique aux pages de détail projet -->
+  <link rel="stylesheet" href="projet.css">
+</head>
+
+<body style="background-color: var(--bg-page); color: var(--text-primary);">
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <header>
+    <nav class="site-nav">
+      <a href="accueil.html" class="nav-logo">[Sans titre]</a>
+      <a href="accueil.html#contact" class="nav-cta">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ===================== CONTENU PRINCIPAL ===================== -->
+  <main>
+
+    <!-- --- HERO PROJET --- -->
+    <section class="projet-hero">
+      <a href="accueil.html" class="projet-retour">← Retour aux projets</a>
+      <h1 class="projet-title">Strate</h1>
+      <p class="projet-meta">Identité visuelle — 2024</p>
+    </section>
+
+    <!-- --- GRILLE D'IMAGES --- -->
+    <section class="projet-galerie">
+      <div class="projet-galerie-grid">
+
+        <!-- Image pleine largeur — panoramique -->
+        <div class="projet-galerie-item full-width">
+          <img
+            src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=1200&q=80"
+            alt="Vue d'ensemble du système d'identité visuelle Strate, déclinaison sur papier texturé"
+          >
+          <p class="projet-galerie-legende">Vue générale du système — déclinaison principale sur papier vergé ivoire</p>
+        </div>
+
+        <!-- Deux images côte à côte -->
+        <div class="projet-galerie-item">
+          <img
+            src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80"
+            alt="Détail du logotype Strate imprimé en risographie noir sur fond beige"
+          >
+          <p class="projet-galerie-legende">Logotype principal, impression risographie une couleur</p>
+        </div>
+
+        <div class="projet-galerie-item">
+          <img
+            src="https://images.unsplash.com/photo-1545235617-9465d2a55698?w=800&q=80"
+            alt="Grille typographique modulaire du projet Strate sur fond blanc"
+          >
+          <p class="projet-galerie-legende">Grille typographique modulaire, variations de graisse et d'espacement</p>
+        </div>
+
+        <!-- Image pleine largeur — application -->
+        <div class="projet-galerie-item full-width">
+          <img
+            src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?w=1200&q=80"
+            alt="Application de l'identité Strate sur cartons d'invitation et programme d'exposition"
+          >
+          <p class="projet-galerie-legende">Application sur supports imprimés — carton d'invitation et programme d'exposition</p>
+        </div>
+
+        <!-- Deux images côte à côte -->
+        <div class="projet-galerie-item">
+          <img
+            src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=800&q=80"
+            alt="Boîte de rangement et papeterie Strate posée sur une surface en béton brut"
+          >
+          <p class="projet-galerie-legende">Boîte de rangement et papeterie, surface béton brut</p>
+        </div>
+
+        <div class="projet-galerie-item">
+          <img
+            src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80"
+            alt="Palette chromatique du projet, nuancier de tons neutres et d'orange rouille"
+          >
+          <p class="projet-galerie-legende">Palette chromatique — tons neutres et orange rouille en accent</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- --- TEXTE DE PRÉSENTATION EN BAS DE PAGE --- -->
+    <section class="projet-texte">
+      <h2 class="projet-texte-titre">À propos du projet</h2>
+      <p>Strate est une galerie indépendante fondée à Bordeaux en 2023. La commande portait sur la conception d'une identité visuelle capable de coexister avec des œuvres très diverses, sans jamais les écraser. Le parti pris a été de travailler avec une typographie à haute densité de contrastes de graisse, imprimée en risographie pour conserver une texture artisanale. Le système repose sur une grille modulaire stricte qui permet des déclinaisons infinies tout en maintenant une cohérence visuelle immédiate. Les couleurs restent délibérément en retrait — sable, lin, ivoire — ponctuées d'un orange rouille discret réservé aux éléments de mise en valeur.</p>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <a href="accueil.html" class="footer-logo">[Sans titre]</a>
+    <ul class="footer-links">
+      <li><a href="accueil.html">Accueil</a></li>
+      <li><a href="projet-01.html">Projets</a></li>
+      <li><a href="accueil.html#contact">Contact</a></li>
+    </ul>
+    <ul class="footer-social">
+      <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="https://www.behance.net/" target="_blank" rel="noopener">Behance</a></li>
+      <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+    </ul>
+    <a href="mailto:contact@sanstitre.fr" class="footer-email">contact@sanstitre.fr</a>
+    <p class="footer-copy">© 2024 [Sans titre] — Tous droits réservés</p>
+  </footer>
+
+</body>
+</html>

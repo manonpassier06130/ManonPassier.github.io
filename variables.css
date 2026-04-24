@@ -1,0 +1,32 @@
+/* =============================================
+   variables.css — Tokens de design du site
+   Pour personnaliser ton site, modifie les
+   valeurs ici. Tout le reste s'adapte seul.
+   ============================================= */
+
+:root {
+
+  /* --- Couleurs --- */
+  --color-primary:  #1A1A1A;   /* boutons, liens, éléments forts */
+  --color-accent:   #FF5E00;   /* highlights, hover, mise en valeur */
+  --bg-page:        #FFFDF7;   /* arrière-plan général de la page */
+  --bg-card:        #F0EDE3;   /* arrière-plan des cartes et blocs */
+  --text-primary:   #1A1A1A;   /* texte principal, titres */
+  --text-secondary: #999999;   /* texte secondaire, labels, légendes */
+
+  /* --- Typographie --- */
+  --font-heading:    'Bricolage Grotesque', serif;
+  --font-body:       'Bricolage Grotesque', sans-serif;
+  --font-size-base:  16px;
+
+  /* --- Espacements --- */
+  --spacing-sm:  8px;
+  --spacing-md:  16px;
+  --spacing-lg:  32px;
+  --spacing-xl:  64px;
+
+  /* --- Divers --- */
+  --radius-card:     8px;
+  --transition-base: 0.2s ease;
+
+}

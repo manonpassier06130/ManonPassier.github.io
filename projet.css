@@ -1,0 +1,161 @@
+/* projet.css — Styles partagés par toutes les pages de détail projet */
+
+/* Section hero d'une page projet */
+.projet-hero {
+  background-color: var(--bg-page);
+  padding: var(--spacing-xl) var(--spacing-lg);
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+/* Titre du projet — h1 de la page */
+.projet-title {
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin: 0;
+  line-height: 1.15;
+}
+
+/* Discipline et année */
+.projet-meta {
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin: 0;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+/* Section grille d'images — occupe toute la largeur disponible */
+.projet-galerie {
+  background-color: var(--bg-page);
+  padding: var(--spacing-lg) var(--spacing-lg);
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Grille variable d'images — 2 colonnes par défaut */
+.projet-galerie-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-md);
+}
+
+/* Chaque cellule image dans la grille */
+.projet-galerie-item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+/* Image dans la grille — couvre entièrement sa cellule */
+.projet-galerie-item img {
+  width: 100%;
+  border-radius: var(--radius-card);
+  object-fit: cover;
+  aspect-ratio: 4 / 3;
+}
+
+/* Image pleine largeur — occupe les 2 colonnes */
+.projet-galerie-item.full-width {
+  grid-column: 1 / -1;
+}
+
+/* Image pleine largeur — aspect ratio plus panoramique */
+.projet-galerie-item.full-width img {
+  aspect-ratio: 16 / 7;
+}
+
+/* Légende sous l'image */
+.projet-galerie-legende {
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* Section texte du projet — en bas de page */
+.projet-texte {
+  background-color: var(--bg-page);
+  padding: var(--spacing-xl) var(--spacing-lg);
+  max-width: 720px;
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+/* Titre de la section texte */
+.projet-texte-titre {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+/* Paragraphe de description du projet */
+.projet-texte p {
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  color: var(--text-secondary);
+  margin: 0;
+  line-height: 1.7;
+}
+
+/* Lien retour vers l'accueil */
+.projet-retour {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  text-decoration: none;
+  border-bottom: 1px solid var(--bg-card);
+  padding-bottom: 2px;
+  transition: color var(--transition-base);
+  margin-bottom: var(--spacing-lg);
+}
+
+/* Hover du lien retour */
+.projet-retour:hover {
+  color: var(--color-accent);
+}
+
+/* --- Responsive mobile (max 768px) --- */
+@media (max-width: 768px) {
+
+  .projet-hero {
+    padding: var(--spacing-lg) var(--spacing-md);
+  }
+
+  .projet-galerie {
+    padding: var(--spacing-md);
+  }
+
+  /* La grille passe en colonne unique sur mobile */
+  .projet-galerie-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .projet-galerie-item.full-width {
+    grid-column: 1;
+  }
+
+  .projet-texte {
+    padding: var(--spacing-lg) var(--spacing-md);
+  }
+
+  .projet-title {
+    font-size: 1.8rem;
+  }
+
+}

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>[Portfolio - Atelier] — Portfolio</title>
+
+  <!-- Google Fonts — Bricolage Grotesque -->
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <!-- Feuilles de style dans l'ordre obligatoire -->
+  <link rel="stylesheet" href="variables.css">
+  <link rel="stylesheet" href="reset.css">
+  <link rel="stylesheet" href="nav.css">
+  <link rel="stylesheet" href="hero.css">
+  <link rel="stylesheet" href="projects.css">
+  <link rel="stylesheet" href="contact.css">
+  <link rel="stylesheet" href="footer.css">
+</head>
+
+<body style="background-color: var(--bg-page); color: var(--text-primary);">
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <header>
+    <nav class="site-nav">
+      <!-- Logo centré -->
+      <a href="accueil.html" class="nav-logo">Atelier Grignotte</a>
+
+      <!-- Bouton d'action à droite -->
+      <a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ===================== CONTENU PRINCIPAL ===================== -->
+  <main>
+
+    <!-- --- 1. HERO — Bannière d'introduction --- -->
+    <section class="hero">
+      <h1 class="hero-title">Portfolio,<br>Manon Passier</h1>
+      <p class="hero-tagline">Un espace de collecte visuelle où chaque projet explore la tension entre le geste brut et la forme construite, entre ce qui est dit et ce qui reste suspendu.</p>
+      <p class="hero-meta">Design graphique &amp; photographie — Nice</p>
+    </section>
+
+    <!-- --- 2. GRILLE DE PROJETS --- -->
+    <section class="projects">
+      <h2 class="projects-title">Mes Projets</h2>
+
+      <div class="projects-grid">
+
+        <!-- Carte projet 1 -->
+        <a href="projet-01.html" class="project-card">
+          <div class="project-card-image">
+            <img
+              src="Image 2.png"
+              alt="Composition abstraite de formes géométriques sur fond sable pour le projet Strate"
+            >
+          </div>
+          <div class="project-card-body">
+            <p class="project-card-meta">Identité visuelle — 2024</p>
+            <h3 class="project-card-title">Cache Cache </h3>
+            <p class="project-card-desc">Conception d'un système d'identité visuelle pour une galerie indépendante. Le projet interroge la cohabitation du blanc institutionnel et de la matière brute, à travers typographie modulaire et impression risographie.</p>
+          </div>
+        </a>
+
+        <!-- Carte projet 2 -->
+        <a href="projet-02.html" class="project-card">
+          <div class="Soap Checkout">
+            <img
+              src="Image 1.png"
+              alt="Photographie en noir et blanc d'une main tenant un fragment de papier translucide"
+            >
+          </div>
+          <div class="project-card-body">
+            <p class="project-card-meta">Photographie — 2024</p>
+            <h3 class="project-card-title">Soap Checkout</h3>
+            <p class="project-card-desc">Série photographique documentant les traces laissées par les objets du quotidien sur les surfaces domestiques. Vingt tirages argentiques explorant la poésie discrète de l'usure et du déplacement.</p>
+          </div>
+        </a>
+
+        <!-- Carte projet 3 -->
+        <a href="projet-03.html" class="project-card">
+          <div class="project-card-image">
+            <img
+              src="Image 3.png"
+              alt="Mise en page typographique expérimentale avec texte fragmenté sur fond beige"
+            >
+          </div>
+          <div class="project-card-body">
+            <p class="project-card-meta">Branding — 2023</p>
+            <h3 class="project-card-title">Les Combattantes</h3>
+            <p class="project-card-desc">Publication de 64 pages autour du silence dans le langage. Mise en page expérimentale où les blancs typographiques deviennent porteurs de sens, accompagnée de fragments poétiques et de photographies de plateau.</p>
+          </div>
+        </a>
+
+        <!-- Carte projet 4 -->
+        <a href="projet-04.html" class="project-card">
+          <div class="project-card-image">
+            <img
+              src="Image 4.png"
+              alt="Affiche de signalétique colorée dans un espace public minimaliste"
+            >
+          </div>
+          <div class="project-card-body">
+            <p class="project-card-meta">Edition — 2023</p>
+            <h3 class="project-card-title">Diner presque gaché </h3>
+            <p class="project-card-desc">Système de signalétique pour un espace de transit temporaire. Conçu pour être lisible à grande vitesse tout en gardant une cohérence poétique. Couleurs désaturées, pictogrammes dessinés à la main, supports éphémères.</p>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- --- 3. FORMULAIRE CONTACT --- -->
+    <section class="contact" id="contact">
+      <div class="contact-inner">
+
+        <h2 class="contact-title">Travaillons ensemble</h2>
+        <p class="contact-intro">Commandes, collaborations, questions — je réponds à tous les messages dans les 48 heures.</p>
+
+        <!-- Formulaire — pas de balise form, on utilise un conteneur div avec classe -->
+        <div class="contact-form">
+
+          <div class="form-group">
+            <label for="nom">Nom</label>
+            <input type="text" id="nom" name="nom" placeholder="Votre nom">
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="votre@email.com">
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Décrivez votre projet ou votre demande…"></textarea>
+          </div>
+
+          <!-- Bouton d'envoi — type button pour éviter tout rechargement de page -->
+          <button type="button" class="btn-submit">Envoyer</button>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- --- 4. BOUTON CTA --- -->
+    <section class="cta">
+      <a href="#projects" class="btn-cta">Voir tous les projets</a>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+
+    <!-- Logo -->
+    <a href="accueil.html" class="footer-logo">Manon Passier</a>
+
+    <!-- Liens répétés -->
+    <ul class="footer-links">
+      <li><a href="accueil.html">Accueil</a></li>
+      <li><a href="projet-01.html">Projets</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <!-- Réseaux sociaux -->
+    <ul class="footer-social">
+      <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="https://www.behance.net/" target="_blank" rel="noopener">Behance</a></li>
+      <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+    </ul>
+
+    <!-- Email affiché -->
+    <a href="mailto:contact@sanstitre.fr" class="footer-email">Atelier.Grignotte.fr</a>
+
+    <!-- Copyright -->
+    <p class="footer-copy">© 2024 [Sans titre] — Tous droits réservés</p>
+
+  </footer>
+
+</body>
+</html>

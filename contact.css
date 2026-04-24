@@ -1,0 +1,147 @@
+/* contact.css — Styles du formulaire de contact et du bouton CTA */
+
+/* Section contact — fond légèrement différent pour marquer la rupture */
+.contact {
+  background-color: var(--bg-card);
+  padding: var(--spacing-xl) var(--spacing-lg);
+}
+
+/* Conteneur intérieur centré */
+.contact-inner {
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+/* Titre de la section contact */
+.contact-title {
+  font-family: var(--font-heading);
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+/* Sous-titre ou intro courte */
+.contact-intro {
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  color: var(--text-secondary);
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* Formulaire — pile verticale de champs */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+/* Groupe label + input */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+/* Label de champ */
+.form-group label {
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* Champs texte et textarea */
+.form-group input,
+.form-group textarea {
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  color: var(--text-primary);
+  background-color: var(--bg-page);
+  border: 1px solid var(--bg-card);
+  border-radius: var(--radius-card);
+  padding: var(--spacing-sm) var(--spacing-md);
+  outline: none;
+  transition: border-color var(--transition-base);
+  width: 100%;
+}
+
+/* Focus sur les champs — met en valeur l'accent */
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: var(--color-accent);
+}
+
+/* Textarea plus haute */
+.form-group textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+/* Bouton d'envoi du formulaire */
+.btn-submit {
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  font-weight: 600;
+  color: var(--bg-page);
+  background-color: var(--color-primary);
+  border: none;
+  border-radius: var(--radius-card);
+  padding: var(--spacing-md) var(--spacing-lg);
+  cursor: pointer;
+  transition: background-color var(--transition-base);
+  align-self: flex-start;
+}
+
+/* Hover du bouton d'envoi */
+.btn-submit:hover {
+  background-color: var(--color-accent);
+}
+
+/* Bouton CTA — section séparée après le formulaire */
+.cta {
+  background-color: var(--bg-page);
+  padding: var(--spacing-xl) var(--spacing-lg);
+  display: flex;
+  justify-content: center;
+}
+
+/* Lien CTA centré */
+.btn-cta {
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--bg-page);
+  background-color: var(--color-primary);
+  text-decoration: none;
+  padding: var(--spacing-md) var(--spacing-xl);
+  border-radius: var(--radius-card);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  transition: background-color var(--transition-base);
+}
+
+/* Hover du bouton CTA */
+.btn-cta:hover {
+  background-color: var(--color-accent);
+}
+
+/* --- Responsive mobile (max 768px) --- */
+@media (max-width: 768px) {
+
+  .contact {
+    padding: var(--spacing-lg) var(--spacing-md);
+  }
+
+  .cta {
+    padding: var(--spacing-lg) var(--spacing-md);
+  }
+
+}
